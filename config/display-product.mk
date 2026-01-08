@@ -2,6 +2,8 @@
 DISPLAY_HAL_DIR := hardware/qcom-caf/sm8650/display
 
 include $(DISPLAY_HAL_DIR)/config/display-modules.mk
+BUILD_DISPLAY_TECHPACK_SOURCE := true
+BUILD_DISPLAY_TECHPACK_SOURCE_VARIANT := true
 PRODUCT_PACKAGES += $(DISPLAY_MODULES_HARDWARE)
 
 #Multi-stc libraries config xml file
