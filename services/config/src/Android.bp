@@ -1,5 +1,5 @@
 cc_library_shared {
-    name: "libdisplayconfig.qti",
+    name: "libdisplayconfig.qti_src_disabled",
     vendor: true,
     cflags: [
         "-Wno-format",

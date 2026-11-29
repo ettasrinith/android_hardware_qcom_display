@@ -1,6 +1,6 @@
 //libgrallocutils
 cc_library_shared {
-    name: "libgrallocutils",
+    name: "libgrallocutils_src_disabled",
     defaults: [
         "qtidisplay_common_defaults",
         "qtidisplay_libubwcp_header_defaults"
@@ -42,7 +42,7 @@ cc_library_shared {
 
 //libgralloccore
 cc_library_shared {
-    name: "libgralloccore",
+    name: "libgralloccore_src_disabled",
     defaults: [
         "qtidisplay_common_defaults",
         "qtidisplay_smmu_header_defaults",
@@ -90,7 +90,7 @@ cc_library_shared {
 
 //libgralloc
 cc_library_shared {
-    name: "libgralloc.qti",
+    name: "libgralloc.qti_src_disabled",
     vendor: true,
     cflags: [
         "-Wno-sign-conversion",

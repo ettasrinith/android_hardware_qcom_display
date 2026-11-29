@@ -1,5 +1,5 @@
 cc_library_shared {
-    name: "libqdMetaData",
+    name: "libqdMetaData_src_disabled",
     vendor: true,
     cflags: [
         "-Wno-sign-conversion",

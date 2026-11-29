@@ -1,6 +1,13 @@
+soong_namespace {
+    imports: [
+        "hardware/qcom-caf/sm8650/display",
+        "vendor/xiaomi/peridot",
+    ],
+}
+
 cc_library_shared {
 
-    name: "libdisplaydebug",
+    name: "libdisplaydebug_src_disabled",
     defaults: ["qtidisplay_common_defaults"],
     sanitize: {
         integer_overflow: true,

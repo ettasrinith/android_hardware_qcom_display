@@ -1,6 +1,6 @@
 cc_library_shared {
 
-    name: "libsdedrm",
+    name: "libsdedrm_src_disabled",
     defaults: ["qtidisplay_defaults"],
     sanitize: {
         integer_overflow: true,
