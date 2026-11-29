@@ -1,5 +1,5 @@
 cc_library_shared {
-    name: "libsdmcore",
+    name: "libsdmcore_src_disabled",
     defaults: [
         "qtidisplay_defaults",
         "qtidisplay_legacy_pphwresourceinfo_defaults",

@@ -1,5 +1,5 @@
 cc_library_shared {
-    name: "libsdmdal",
+    name: "libsdmdal_src_disabled",
     defaults: ["qtidisplay_defaults"],
     sanitize: {
         integer_overflow: true,

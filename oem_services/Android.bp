@@ -3,7 +3,7 @@
 //
 cc_library_shared {
 
-    name: "libfilefinder",
+    name: "libfilefinder_src_disabled",
     defaults: ["qtidisplay_defaults"],
     sanitize: {
         integer_overflow: true,

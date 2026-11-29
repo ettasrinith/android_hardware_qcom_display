@@ -2,7 +2,7 @@ composer_srcs = ["*.cpp"]
 
 cc_binary {
 
-    name: "vendor.qti.hardware.display.composer-service",
+    name: "vendor.qti.hardware.display.composer-service_src_disabled",
     defaults: ["qtidisplay_defaults"],
     sanitize: {
         integer_overflow: true,
