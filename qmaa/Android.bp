@@ -1,6 +1,7 @@
 soong_namespace {
     imports: [
         "hardware/qcom-caf/sm8650",
+        "hardware/qcom-caf/sm8650/display",
     ],
 }
 composer_srcs = ["*.cpp"]
